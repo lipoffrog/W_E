@@ -1,3 +1,4 @@
+
 name: Test Awake API
 
 on:
@@ -18,6 +19,9 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.x'
+
+      - name: Install dependencies
+        run: pip install requests
 
       - name: Run Awake API test
         run: python test_awake_api.py
