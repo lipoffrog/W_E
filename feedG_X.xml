@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Erwachet!</title>
+    <description>Audio der Zeitschrift Erwachet! von JW.ORG</description>
+    <link>https://www.jw.org/</link>
+    <language>de-de</language>
+    <itunes:author>JW.ORG</itunes:author>
+    <itunes:category text="Religion &amp; Spirituality" />
+    <item>
+      <title>Einführung</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-01</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/df17a28/1/o/g_X_202611_01.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Was ist Einsamkeit?</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-02</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/22f9427/1/o/g_X_202611_02.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Warum fühlen sich viele einsam?</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-03</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/7ab8f99/1/o/g_X_202611_03.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Anderen Gutes tun</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-04</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/028b614/1/o/g_X_202611_04.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Enge Freundschaften aufbauen</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-05</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/fddc008/1/o/g_X_202611_05.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Einen Sinn im Leben finden</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-06</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/7bfaef5/1/o/g_X_202611_06.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Seite 16</title>
+      <description>Erwachet!, 2026</description>
+      <guid isPermaLink="false">g-x-202611-07</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:28 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/9ac6858/1/o/g_X_202611_07.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

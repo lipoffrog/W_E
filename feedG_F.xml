@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Réveillez-vous !</title>
+    <description>Audio du magazine Réveillez-vous ! de JW.ORG</description>
+    <link>https://www.jw.org/</link>
+    <language>fr-fr</language>
+    <itunes:author>JW.ORG</itunes:author>
+    <itunes:category text="Religion &amp; Spirituality" />
+    <item>
+      <title>Introduction</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-01</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/028dda/1/o/g_F_202611_01.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Qu'est-ce que la solitude ?</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-02</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/d2d492c/1/o/g_F_202611_02.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Pourquoi beaucoup se sentent-ils seuls ?</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-03</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/2619c45/1/o/g_F_202611_03.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Penser aux autres</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-04</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/1c5367/1/o/g_F_202611_04.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Se faire de vrais amis</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-05</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/3239c2/1/o/g_F_202611_05.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Avoir un but dans la vie</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-06</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/ea98a91/1/o/g_F_202611_06.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Page 16</title>
+      <description>Réveillez-vous !, 2026</description>
+      <guid isPermaLink="false">g-f-202611-07</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:18 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/386226e/1/o/g_F_202611_07.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

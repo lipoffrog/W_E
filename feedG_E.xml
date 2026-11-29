@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Awake!</title>
+    <description>Awake! magazine audio from JW.ORG</description>
+    <link>https://www.jw.org/</link>
+    <language>en-us</language>
+    <itunes:author>JW.ORG</itunes:author>
+    <itunes:category text="Religion &amp; Spirituality" />
+    <item>
+      <title>Introduction</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-01</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/ed5ca3/1/o/g_E_202611_01.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>What Is Loneliness?</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-02</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/0580f5b/1/o/g_E_202611_02.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Why Are So Many People Lonely?</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-03</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/5b6889/1/o/g_E_202611_03.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Focus on Others</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-04</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/c9e39e/1/o/g_E_202611_04.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Make Good Friends</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-05</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/30115a9/1/o/g_E_202611_05.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Find Purpose in Life</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-06</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/d89f7c4/1/o/g_E_202611_06.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Page 16</title>
+      <description>Awake!, 2026</description>
+      <guid isPermaLink="false">g-e-202611-07</guid>
+      <pubDate>Sun, 29 Nov 2026 23:38:08 GMT</pubDate>
+      <enclosure url="https://cfp2.jw-cdn.org/a/e2e5d30/1/o/g_E_202611_07.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
