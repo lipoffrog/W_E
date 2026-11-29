@@ -1,0 +1,34 @@
+
+name: Update Awake Feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 16 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update_awake_feed:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.x'
+
+      - name: Run Awake update script
+        run: python update_awake_feed.py
+
+      - name: Commit updated feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feedG_E.xml feedG_F.xml feedG_X.xml
+          git diff --cached --quiet || git commit -m "Update Awake feeds"
+          git push
